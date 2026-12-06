@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+@import './lib/style.css';
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  background: var(--color-stage);
+  color: var(--color-foreground);
+}

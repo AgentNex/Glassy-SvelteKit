@@ -1,0 +1,48 @@
+/* Liquid Glass for Svelte: library styles and tokens.
+   Tailwind v4: consuming apps keep their own `@import "tailwindcss"`; this file
+   only adds what the glass needs and lets Tailwind discover our classes. */
+@source "./";
+
+@theme {
+  --color-stage: #e9eaee;
+  --color-foreground: #15161a;
+  --color-muted-foreground: #5f6169;
+  --color-faint: #8b8d95;
+  --color-brand: #3291ff;
+  --color-ring: #3291ff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-stage: #101114;
+    --color-foreground: #f4f5f7;
+    --color-muted-foreground: #a2a4ad;
+    --color-faint: #6f717a;
+  }
+}
+
+/* The glass host's base: the action also injects this at runtime, so copied
+   components work without importing this file. */
+@layer components {
+  :where([data-glass-host]) {
+    position: relative;
+    isolation: isolate;
+  }
+}
+
+[data-glass-host],
+[data-glass-anchor] {
+  -webkit-tap-highlight-color: transparent;
+}
+
+[data-glass-host][data-glass-ready] {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+[data-glass-ready] [data-glass-fallback] {
+  visibility: hidden;
+}
