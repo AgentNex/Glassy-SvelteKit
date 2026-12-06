@@ -1,0 +1,30 @@
+Glassy SvelteKit
+===============
+
+This package is a Svelte 5 / SvelteKit port of two MIT-licensed projects.
+All credit for the original design, optics and physics belongs to their
+authors.
+
+1. Liquid Glass
+   Author: Bilal Abdullah Gürşen
+   Repository: https://github.com/bilalgursen/liquid-glass
+   Licence: MIT, Copyright (c) 2026 Bilal Abdullah Gürşen
+
+   The WebGL2 engine, GLSL shaders, spring solver, DOM snapshot and sweep
+   transition in this package are ported from it.
+
+2. Glisse
+   Author: Kelvin Zhang
+   Repository: https://github.com/0kzh/glisse
+   Licence: MIT, Copyright (c) 2026 Kelvin Zhang
+
+   The SVG displacement lens, chromatic dispersion, backdrop mirroring and
+   spring physics in this package are ported from it. The port was made
+   from a fork of the repository; the original project is 0kzh/glisse.
+
+Both licences require that the copyright notice and permission notice be
+included in all copies or substantial portions of the software. They are
+reproduced in LICENSE.
+
+The Svelte 5 bindings, components and actions added by this port are
+released under the same MIT licence.

@@ -87,8 +87,12 @@ npm run build    # SvelteKit demo build
 npm run package  # svelte-package → dist/
 ```
 
-## Licence
+## Credits and licence
 
-MIT. Takes the upstream MIT notice:
+Glisse is by **Kelvin Zhang**: [github.com/0kzh/glisse](https://github.com/0kzh/glisse).
+This Svelte port was made from a fork of that repository; all credit for the
+original design, optics and physics is his.
+
+MIT. The upstream MIT notice is kept verbatim in `LICENSE`:
 
 > Copyright (c) 2026 Kelvin Zhang

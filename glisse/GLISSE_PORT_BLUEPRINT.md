@@ -1,7 +1,9 @@
 # Glisse → Svelte 5 port: architecture blueprint
 
-Source audited: `AgentNex/glisse` @ `a692109` (Release 1.0.2, 2026-12-01),
-MIT, Copyright (c) 2026 Kelvin Zhang. Reference clone: `.ref/glisse`
+Source audited: a fork (`AgentNex/glisse`) of the original
+[`0kzh/glisse`](https://github.com/0kzh/glisse) @ `a692109`
+(Release 1.0.2, 2026-12-01), MIT, Copyright (c) 2026 Kelvin Zhang.
+Reference clone: `.ref/glisse`
 (gitignored, removed before delivery). Upstream is a zero-runtime-dependency
 React 18/19 library whose only peer deps are React and React DOM.
 

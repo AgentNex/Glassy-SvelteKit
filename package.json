@@ -1,9 +1,28 @@
 {
   "name": "glassy-sveltekit",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Liquid Glass UI for Svelte 5 and SvelteKit, drawn by one shared WebGL2 engine.",
   "type": "module",
   "license": "MIT",
+  "author": "Glassy SvelteKit contributors",
+  "contributors": [
+    {
+      "name": "Bilal Abdullah Gürşen",
+      "url": "https://github.com/bilalgursen",
+      "comment": "Original Liquid Glass (MIT)"
+    },
+    {
+      "name": "Kelvin Zhang",
+      "url": "https://github.com/0kzh",
+      "comment": "Original Glisse (MIT)"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AgentNex/Glassy-SvelteKit.git"
+  },
+  "homepage": "https://github.com/AgentNex/Glassy-SvelteKit#readme",
+  "bugs": "https://github.com/AgentNex/Glassy-SvelteKit/issues",
   "svelte": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
@@ -16,7 +35,8 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "dist"
+    "dist",
+    "NOTICE"
   ],
   "sideEffects": [
     "**/*.css"

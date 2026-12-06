@@ -9,7 +9,10 @@ installable with one command:
   displacement with RGB chromatic dispersion, `data-glisse-backdrop`
   mirroring and spring physics. Zero runtime dependencies.
 
-TypeScript, full SSR safety, no Tailwind requirement.
+TypeScript, full SSR safety, no Tailwind requirement. Built on two MIT
+originals, with thanks to Bilal Abdullah Gürşen ([Liquid
+Glass](https://github.com/bilalgursen/liquid-glass)) and Kelvin Zhang
+([Glisse](https://github.com/0kzh/glisse)).
 
 ```sh
 npm install glassy-sveltekit
@@ -87,9 +90,27 @@ npm run package  # svelte-package → dist/
 
 The Glisse source also lives in `glisse/` as its own standalone project.
 
-## Licence
+## Credits and licence
 
-MIT. Includes:
+This package is a Svelte 5 port that stands on two MIT-licensed originals. All
+credit for the design, the optics and the physics goes to their authors, with
+thanks:
 
-- Liquid Glass, Copyright (c) 2026 Bilal Abdullah Gürşen
-- Glisse, Copyright (c) 2026 Kelvin Zhang
+- **Liquid Glass** by **Bilal Abdullah Gürşen**:
+  [github.com/bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass).
+  Its shared WebGL2 engine, GLSL shader, spring solver and sweep transition
+  are the heart of the `Glass*` components (MIT).
+- **Glisse** by **Kelvin Zhang**:
+  [github.com/0kzh/glisse](https://github.com/0kzh/glisse). Its SVG
+  displacement, RGB chromatic dispersion, `data-glisse-backdrop` mirroring and
+  spring physics are the heart of the Glisse components (MIT). This port was
+  made from a fork of that repository; the original is `0kzh/glisse`.
+
+Both are **MIT**. The copyright notices are kept verbatim in
+[`LICENSE`](./LICENSE) and [`NOTICE`](./NOTICE), as the licence requires:
+
+> Copyright (c) 2026 Bilal Abdullah Gürşen
+> Copyright (c) 2026 Kelvin Zhang
+
+Everything added by this port (the Svelte 5 components, actions and bindings)
+is released under the same MIT licence.
