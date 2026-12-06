@@ -1,6 +1,6 @@
 {
   "name": "glassy-sveltekit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Liquid Glass UI for Svelte 5 and SvelteKit, drawn by one shared WebGL2 engine.",
   "type": "module",
   "license": "MIT",
@@ -12,6 +12,7 @@
       "svelte": "./dist/index.js"
     },
     "./style.css": "./dist/style.css",
+    "./glisse.css": "./dist/glisse/styles/styles.css",
     "./package.json": "./package.json"
   },
   "files": [

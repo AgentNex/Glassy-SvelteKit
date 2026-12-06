@@ -1,5 +1,6 @@
 @import 'tailwindcss';
 @import './lib/style.css';
+@import './lib/glisse/styles/styles.css';
 
 html,
 body {
