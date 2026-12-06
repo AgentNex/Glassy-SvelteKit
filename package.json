@@ -1,5 +1,5 @@
 {
-  "name": "liquid-glass-svelte",
+  "name": "glassy-sveltekit",
   "version": "0.1.0",
   "description": "Liquid Glass UI for Svelte 5 and SvelteKit, drawn by one shared WebGL2 engine.",
   "type": "module",
